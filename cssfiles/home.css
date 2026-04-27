@@ -1,0 +1,105 @@
+body{
+    padding: 0;
+}
+.row{
+    --bs-gutter-x: 0;
+}
+.top{
+    position: sticky;
+    top:0;
+    z-index:100;
+}
+.card-text{
+    color: #000;
+    max-height: 250px;
+}
+.w-100 {
+    height: 500px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.car{
+    background-size: 100% 100%;
+    background-color:rgba(0,0,0,0.3) ;
+    background-blend-mode: overlay;
+}
+.carousel-inner{
+    background-color: rgba(0,0,0,0.5);
+}
+.cad{
+    padding:0.5rem;
+}
+.card:hover{
+    box-shadow: 10px 10px 10px rgba(0,0,0,1);
+    animation: none;
+    transform: scale(1.02);
+}
+@media (max-width:992px) {
+    .card{
+        margin:50px;
+        margin-left: 350px;
+    }
+}
+#preloader{
+    background:#fff;
+    top:0;
+    left:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100%;
+    width:100%;
+    position:fixed;
+    z-index: 1000;
+}
+.pic{
+    height:500px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding-right: 0;
+}
+.abou{
+    margin:10px;
+}
+.focus{
+    margin: 10px;
+}
+.focus ul,.foucs ol{
+    padding:20px;
+}
+.abt{
+    height:550px;
+    width:450px;
+}
+.para{
+    padding-left:20px;
+    word-spacing: 10px;
+}
+.cont{
+    padding-right: 0;
+}
+.ico{
+    height:100px;
+    padding: 0.5em;
+}
+.cad{
+    margin-bottom: 50px;
+}
+.card{
+    animation:card;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    transition: ease-in-out;
+    animation-direction:alternate;
+}
+    @keyframes card {
+        
+    from{transform: scale(0.9);
+    transition-duration: 0.5s;
+    transition: ease-in-out;}
+    to{transform: scale(1);
+        transition-duration: 5s;
+        transition: ease-in-out;}
+    }
+
+

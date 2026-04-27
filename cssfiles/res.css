@@ -1,0 +1,52 @@
+.res{
+
+	outline	 : solid;
+	height	 : 100px;
+	width	 :500px;
+	margin : 50px;
+	place-self : center;
+	padding-left :50px;
+}
+.ban1{
+	outline  : solid;
+	height	 : 100px;
+}
+.ban2{
+	outline  : solid;
+	height	 : 100px;
+}
+
+.ban3{
+	outline  : solid;
+	height	 : 100px;
+}
+.enter
+{
+	text-align:center;	
+}
+.button
+{
+	text-align:center;
+	padding-left:10px;
+	padding-top:10px;
+}
+.btns
+{
+	margin:10px;
+	background-color:black;
+	color:white;
+}
+.para
+{
+	margin:20px;
+}
+.img
+{
+	height : 100px;
+	margin:50px;
+}
+.imgs
+{
+	height : 500px;
+	margin:50px;
+}

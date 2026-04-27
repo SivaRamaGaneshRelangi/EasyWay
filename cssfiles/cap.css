@@ -1,0 +1,46 @@
+.s
+{
+	margin:0px;
+	padding:0px;
+	padding-bottom:50px;
+}
+.enter
+{
+	text-align:center;	
+}
+.button
+{
+	text-align:center;
+	padding-left:20px;
+	padding-top:10px;
+}
+.btns
+{
+	margin:10px;
+	background-color:black;
+	color:white;
+}
+.tab
+{
+	padding:50px;
+}
+.disabled
+{
+	background-color:white;
+}
+.img
+{
+	width:500px;
+	padding-left:50px;
+	position:right;
+}
+i
+{
+	text-align:right;
+	padding-left:150px;
+}
+.capa
+{
+	padding-left:10px;
+
+}

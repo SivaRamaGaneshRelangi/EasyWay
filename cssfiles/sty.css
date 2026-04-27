@@ -1,0 +1,105 @@
+.whole
+{
+	background-color: skyblue;
+	padding:90px;
+}
+.iptable
+{
+	background-color:yellow;
+}
+.copy
+{
+	background-color:black;
+	color:white;
+	padding-bottom:10px;
+	text-align:center;
+}
+.footer
+{
+	background-color:black;
+	color:white;
+	padding:20px;
+}
+.footer .row{
+	justify-content: flex-end;
+}
+h5
+{
+	padding-left:10px;
+	padding-bottom:0px;
+	padding-top:0px;
+}
+.a
+{
+	color:white;
+	text-decoration:none;
+}
+a{
+	color:white;
+	text-decoration:none;
+}
+a:hover
+{
+	 opacity :0.5;
+}
+.menu
+{
+	background-color:lightgreen;
+	padding-right:50px;
+	animation-name: exam;
+	animation-duration: 5s;
+	animation-iteration-count: infinite;
+}
+@keyframes exam {
+	0%{background-color: skyblue;}
+	50%{background-color: aqua;}
+	100%{background-color: skyblue;}
+	100%{animation-timing-function: ease-in-out;}
+	
+	
+}
+marquee
+{
+	color:red;
+	margin-top:10px;
+	margin-bottom:10px;
+}
+.radio
+{
+	padding:10px;
+}
+.optable
+{
+	background-color:yellow;
+	margin-top:50px;
+}
+#submit
+{
+	margin:20px;
+	max-width:fit-content;
+	max-height:fit-content;
+}
+.data
+{
+	background-color: aquamarine;
+	margin-bottom: 2px;
+	max-width: 300px;
+	max-height: 140px;
+	overflow-x: scroll;
+	overflow-y: scroll;
+	scroll-behavior: smooth;
+	scrollbar-width: none;
+}
+.title
+{
+	position:sticky;
+	text-align: left;
+}
+.def
+{
+	padding-left:20px;
+}
+.ex
+{
+	padding-left:100px;
+}

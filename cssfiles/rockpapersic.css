@@ -1,0 +1,102 @@
+.block{
+    place-items:center;
+}
+.bd{
+    background-color: rgba(51, 0, 255, 0.74);
+}
+.con{
+    place-items:calc(".gamearea","center");
+}
+.gamearea{
+    margin-top:20px;
+    margin-bottom:50px;
+    border-radius: 30%;
+    height:60rem;
+    width:50rem;
+    background-color: aqua;
+    place-items: center;
+}
+.opt{
+    height:150px;
+    width:150px;
+    margin: 50px;
+    border-radius: 100%;
+    display: inline-flex;
+    background-color: black;
+}
+.optuse{
+    height:150px;
+    width:150px;
+    border-radius: 100%;
+    margin: 50px;
+    margin-top:4rem;
+    display: inline-flex;
+}
+.rock,.userock{
+    background-image:url("images/rock.jpg");
+}
+.paper,.usepaper{
+    background-image:url("images/paper.jpg");
+}
+.sic,.usesic{
+    background-image:url("images/scissor.jpeg");
+}
+#optout,#optuseout{
+    height:150px;
+    width:150px;
+    border-radius: 100%;
+    margin:0.5rem;
+    background-color: azure;
+}
+.text{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: xx-large;
+    font-display:inherit;
+    text-decoration: underline;
+}
+select{
+    align-content: center;
+}
+td input{
+    width:100px;
+}
+.modal-content {
+    position: absolute;
+    width:50%;
+    top: 50%;
+    left: 50%;
+    place-items:center;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    animation: popUp 0.5s ease-out;
+  }
+    
+    @keyframes popUp {
+      0% { transform: translate(-50%, -50%) scale(0.5); opacity: 0; }
+      100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+    }
+    
+    .confetti {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      background-color: red;
+      animation: fall 3s linear infinite;
+      z-index: 100000;
+    }
+    
+    @keyframes fall {
+      0% {
+        transform: translateY(-10px) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+    
+
